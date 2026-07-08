@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Entornos / secretos
+.env
+.env.*
+
+# Outputs generados por la demo (regenerables con `python demo_thompson_sampling.py`)
+*.png
+*.csv
+
+# OS / editores
+.DS_Store
+.vscode/
+.idea/
